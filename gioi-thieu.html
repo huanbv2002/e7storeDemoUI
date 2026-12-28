@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giới thiệu | E7 Store</title>
+  <link rel="icon" href="images/logos/icon.png">
+  <link rel="stylesheet" href="style/bootstrap.min.css">
+  <link rel="stylesheet" href="style/style.css">
+  <script defer src="script/jquery.min.js"></script>
+  <script defer src="script/cards.js"></script>
+  <script defer src="script/app.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a href="index.html"><img class="logo" src="images/logos/logoe7.webp" alt="E7 Store"></a>
+    <button id="menu" aria-expanded="false" aria-label="Menu" aria-controls="nav">☰</button>
+    <nav id="nav">
+      <a href="index.html"><img src="images/ui/buttons/nav-trang-chu.webp" alt="Trang chủ"></a>
+      <a href="san-pham.html"><img src="images/ui/buttons/nav-san-pham.webp" alt="Sản phẩm"></a>
+      <a href="gioi-thieu.html"><img src="images/ui/buttons/nav-gioi-thieu.webp" alt="Giới thiệu"></a>
+      <a href="lien-he.html"><img src="images/ui/buttons/nav-lien-he.webp" alt="Liên hệ"></a>
+    </nav>
+    <a class="bag" href="gio-hang.html" aria-label="Giỏ hàng">
+      <img src="images/ui/icons/bag.webp" alt=""><span id="count">0</span>
+    </a>
+    <button id="account" class="graphic"><img src="images/ui/buttons/login.webp" alt="Đăng nhập"><span hidden>Đăng xuất</span></button>
+  </div>
+  <div class="divider" aria-hidden="true"><span></span></div>
+</header>
+<main>
+<div class="wrap section">
+<div class="row g-4 align-items-center"><article class="col-lg-5">
+<h1>Về E7 Store</h1><p>E7 Store là cửa hàng mẫu dành cho người chơi Epic Seven muốn trang trí hồ sơ bằng chân dung nhân vật yêu thích.</p>
+<h2>Cách nhận thẻ</h2>
+<ol><li>Chọn mẫu và xem ảnh chi tiết.</li><li>Thêm thẻ vào giỏ, chọn Server và nhập UID.</li><li>Cửa hàng sẽ tạo và giao thẻ thủ công trong game. Ảnh trên web chỉ dùng để xem trước.</li></ol>
+<p>Bản đồ án chỉ mô phỏng quy trình đặt hàng.</p>
+<a class="graphic explore" href="san-pham.html"><img src="images/ui/buttons/explore.webp" alt="Khám phá bộ sưu tập"></a></article>
+<section class="col-lg-7"><h2>Video hướng dẫn đặt thẻ</h2>
+<div class="video-frame"><video id="video" controls muted playsinline preload="metadata" src="videos/huong-dan.webm" aria-label="Hướng dẫn đặt thẻ Epic Seven"></video></div></section></div>
+</div>
+</main>
+<footer>
+  <div class="divider" aria-hidden="true"><span></span></div>
+<div class="wrap d-flex justify-content-between flex-wrap gap-3">
+  <span>© E7 Store · Dự án Thiết kế Web</span>
+  <a href="dang-ky.html">Đăng ký</a><a href="gioi-thieu.html#video">Video hướng dẫn</a><a href="lien-he.html">Liên hệ</a>
+</div></footer>
+<dialog id="login">
+  <button class="close" aria-label="Đóng">×</button>
+  <h2 class="icon-title"><img src="images/ui/icons/user.webp" alt="">Đăng nhập</h2>
+  <form id="signin">
+    <label>Email<input type="email" name="email" required></label>
+    <label>Mật khẩu<input type="password" name="password" required></label>
+    <p role="status"></p>
+    <div class="actions"><button class="graphic"><img src="images/ui/buttons/login.webp" alt="Đăng nhập"></button><a class="graphic" href="dang-ky.html"><img src="images/ui/buttons/register-dark.webp" alt="Đăng ký"></a></div>
+  </form>
+</dialog>
+<div id="notice" role="status"></div>
+</body>
+</html>
